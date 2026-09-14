@@ -1,7 +1,7 @@
 
 <div align="center">
 <h1>DoubleDiffusion </h1>
-<h3>Combining Heat Diffusion:fire: with Denoising Diffusion <br>  for Generative Learning on 3D Meshes</h3>
+<h3>Combining Heat Diffusion:fire: with Denoising Diffusion <br>  for Texture Generation on 3D Meshes</h3>
 
 
 [![Paper](https://img.shields.io/badge/arXiv-PDF-b31b1b)](https://arxiv.org/abs/2501.03397)  [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
